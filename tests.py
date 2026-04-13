@@ -116,4 +116,3 @@ class TestBooksCollector:
         favorites = collector.get_list_of_favorites_books()
         assert favorites == ["Книга 1", "Книга 2"]
 
-
